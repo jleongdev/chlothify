@@ -66,13 +66,13 @@ def show_login_window():
     username_frame.pack(fill='x', pady=(0, 20))
     
     username_entry = tk.Entry(username_frame, font=('Segoe UI', 12), 
-                             bg="white", fg="#999999", relief='flat', bd=0)
+                             bg="white", fg="#999999", relief='flat', bd=0,
+                             insertbackground="#2196F3", insertwidth=2)
     username_entry.pack(padx=15, pady=12, fill='x')
     
     # Set placeholder text
     username_placeholder = "Enter your username"
     username_entry.insert(0, username_placeholder)
-    password_is_placeholder = True
 
     # Password field with placeholder
     password_label = tk.Label(form_inner, text="Password", 
@@ -85,7 +85,8 @@ def show_login_window():
     password_frame.pack(fill='x', pady=(0, 30))
     
     password_entry = tk.Entry(password_frame, font=('Segoe UI', 12), 
-                             bg="white", fg="#999999", relief='flat', bd=0)
+                             bg="white", fg="#999999", relief='flat', bd=0,
+                             insertbackground="#2196F3", insertwidth=2)
     password_entry.pack(padx=15, pady=12, fill='x')
     
     # Set placeholder text
